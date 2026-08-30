@@ -5,6 +5,8 @@ const rateLimit = require('express-rate-limit');
 const {
   createIncident,
   getIncidents,
+  getRecentIncidents,
+  getNearbyIncidents,
   getIncidentById,
   updateIncidentStatus,
 } = require('../controllers/incidentController');
@@ -18,6 +20,8 @@ const submitLimiter = rateLimit({
 
 // Public read endpoints
 router.get('/', getIncidents);
+router.get('/recent', getRecentIncidents);
+router.get('/nearby', getNearbyIncidents);
 router.get('/:id', getIncidentById);
 
 // Public write endpoints (rate-limited to prevent spam)
