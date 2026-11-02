@@ -1,0 +1,308 @@
+[
+  {
+    "id": 1,
+    "latitude": 25.2,
+    "longitude": 91.55,
+    "riskRating": 0.1649
+  },
+  {
+    "id": 2,
+    "latitude": 25.2,
+    "longitude": 91.559951,
+    "riskRating": 0.2325
+  },
+  {
+    "id": 3,
+    "latitude": 25.2,
+    "longitude": 91.569901,
+    "riskRating": 0.088
+  },
+  {
+    "id": 4,
+    "latitude": 25.2,
+    "longitude": 91.579852,
+    "riskRating": 0.1422
+  },
+  {
+    "id": 5,
+    "latitude": 25.2,
+    "longitude": 91.589802,
+    "riskRating": 0.1563
+  },
+  {
+    "id": 6,
+    "latitude": 25.2,
+    "longitude": 91.599753,
+    "riskRating": 0.1084
+  },
+  {
+    "id": 7,
+    "latitude": 25.2,
+    "longitude": 91.609703,
+    "riskRating": 0.3231
+  },
+  {
+    "id": 8,
+    "latitude": 25.2,
+    "longitude": 91.619654,
+    "riskRating": 0.1654
+  },
+  {
+    "id": 9,
+    "latitude": 25.2,
+    "longitude": 91.629605,
+    "riskRating": 0.3914
+  },
+  {
+    "id": 10,
+    "latitude": 25.2,
+    "longitude": 91.639555,
+    "riskRating": 0.4393
+  },
+  {
+    "id": 11,
+    "latitude": 25.2,
+    "longitude": 91.649506,
+    "riskRating": 0.1327
+  },
+  {
+    "id": 12,
+    "latitude": 25.2,
+    "longitude": 91.659456,
+    "riskRating": 0.3699
+  },
+  {
+    "id": 13,
+    "latitude": 25.2,
+    "longitude": 91.669407,
+    "riskRating": 0.1856
+  },
+  {
+    "id": 14,
+    "latitude": 25.2,
+    "longitude": 91.679357,
+    "riskRating": 0.1234
+  },
+  {
+    "id": 15,
+    "latitude": 25.2,
+    "longitude": 91.689308,
+    "riskRating": 0.1134
+  },
+  {
+    "id": 16,
+    "latitude": 25.2,
+    "longitude": 91.699259,
+    "riskRating": 0.0799
+  },
+  {
+    "id": 17,
+    "latitude": 25.2,
+    "longitude": 91.709209,
+    "riskRating": 0.1132
+  },
+  {
+    "id": 18,
+    "latitude": 25.2,
+    "longitude": 91.71916,
+    "riskRating": 0.0957
+  },
+  {
+    "id": 19,
+    "latitude": 25.2,
+    "longitude": 91.72911,
+    "riskRating": 0.0964
+  },
+  {
+    "id": 20,
+    "latitude": 25.2,
+    "longitude": 91.739061,
+    "riskRating": 0.0953
+  },
+  {
+    "id": 21,
+    "latitude": 25.2,
+    "longitude": 91.749012,
+    "riskRating": 0.104
+  },
+  {
+    "id": 22,
+    "latitude": 25.2,
+    "longitude": 91.758962,
+    "riskRating": 0.3537
+  },
+  {
+    "id": 23,
+    "latitude": 25.2,
+    "longitude": 91.768913,
+    "riskRating": 0.1508
+  },
+  {
+    "id": 24,
+    "latitude": 25.2,
+    "longitude": 91.778863,
+    "riskRating": 0.3487
+  },
+  {
+    "id": 25,
+    "latitude": 25.2,
+    "longitude": 91.788814,
+    "riskRating": 0.1587
+  },
+  {
+    "id": 26,
+    "latitude": 25.2,
+    "longitude": 91.798764,
+    "riskRating": 0.5198
+  },
+  {
+    "id": 27,
+    "latitude": 25.2,
+    "longitude": 91.808715,
+    "riskRating": 0.1389
+  },
+  {
+    "id": 28,
+    "latitude": 25.2,
+    "longitude": 91.818666,
+    "riskRating": 0.4281
+  },
+  {
+    "id": 29,
+    "latitude": 25.2,
+    "longitude": 91.828616,
+    "riskRating": 0.2943
+  },
+  {
+    "id": 30,
+    "latitude": 25.2,
+    "longitude": 91.838567,
+    "riskRating": 0.1318
+  },
+  {
+    "id": 31,
+    "latitude": 25.2,
+    "longitude": 91.848517,
+    "riskRating": 0.1738
+  },
+  {
+    "id": 32,
+    "latitude": 25.2,
+    "longitude": 91.858468,
+    "riskRating": 0.1154
+  },
+  {
+    "id": 33,
+    "latitude": 25.2,
+    "longitude": 91.868418,
+    "riskRating": 0.1206
+  },
+  {
+    "id": 34,
+    "latitude": 25.2,
+    "longitude": 91.878369,
+    "riskRating": 0.3242
+  },
+  {
+    "id": 35,
+    "latitude": 25.2,
+    "longitude": 91.88832,
+    "riskRating": 0.0874
+  },
+  {
+    "id": 36,
+    "latitude": 25.2,
+    "longitude": 91.89827,
+    "riskRating": 0.0972
+  },
+  {
+    "id": 37,
+    "latitude": 25.2,
+    "longitude": 91.908221,
+    "riskRating": 0.1158
+  },
+  {
+    "id": 38,
+    "latitude": 25.2,
+    "longitude": 91.918171,
+    "riskRating": 0.1519
+  },
+  {
+    "id": 39,
+    "latitude": 25.2,
+    "longitude": 91.928122,
+    "riskRating": 0.1544
+  },
+  {
+    "id": 40,
+    "latitude": 25.2,
+    "longitude": 91.938072,
+    "riskRating": 0.157
+  },
+  {
+    "id": 41,
+    "latitude": 25.2,
+    "longitude": 91.948023,
+    "riskRating": 0.6482
+  },
+  {
+    "id": 42,
+    "latitude": 25.2,
+    "longitude": 91.957974,
+    "riskRating": 0.1142
+  },
+  {
+    "id": 43,
+    "latitude": 25.2,
+    "longitude": 91.967924,
+    "riskRating": 0.1033
+  },
+  {
+    "id": 44,
+    "latitude": 25.2,
+    "longitude": 91.977875,
+    "riskRating": 0.157
+  },
+  {
+    "id": 45,
+    "latitude": 25.2,
+    "longitude": 91.987825,
+    "riskRating": 0.0988
+  },
+  {
+    "id": 46,
+    "latitude": 25.2,
+    "longitude": 91.997776,
+    "riskRating": 0.1367
+  },
+  {
+    "id": 47,
+    "latitude": 25.2,
+    "longitude": 92.007726,
+    "riskRating": 0.0735
+  },
+  {
+    "id": 48,
+    "latitude": 25.2,
+    "longitude": 92.017677,
+    "riskRating": 0.4269
+  },
+  {
+    "id": 49,
+    "latitude": 25.2,
+    "longitude": 92.027628,
+    "riskRating": 0.1493
+  },
+  {
+    "id": 50,
+    "latitude": 25.2,
+    "longitude": 92.037578,
+    "riskRating": 0.4762
+  },
+  {
+    "id": 51,
+    "latitude": 25.2,
+    "longitude": 92.047529,
+    "riskRating": 0.8488
+  }
+]
